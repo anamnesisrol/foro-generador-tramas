@@ -9,16 +9,16 @@ ID,Categoría,Situación base,Subtipo,Intensidad,Compatible con,Tono
 8,CONOCER A ALGUIEN,Uno presencia una discusión vergonzosa del otro en público,drama,medio,"amistad, rivalidad, romance",incómodo
 9,CONOCER A ALGUIEN,"Se conocen durante una clase de prueba de cocina, pintura, yoga, etc.",casual,suave,"amistad, romance",relajante
 10,CONOCER A ALGUIEN,Ambos son enviados por error a la misma cita profesional o entrevista,laboral,medio,"rivalidad, amistad",tenso
-11,REENCUENTROS Y SEGUNDAS OPRT,Se reencuentran en el funeral de alguien que ambos quisieron,drama,fuerte,"amistad, romance, familia",melancólico
-12,REENCUENTROS Y SEGUNDAS OPRT,Coinciden años después en la boda de un amigo en común,social,medio,"amistad, romance",nostálgico
-13,REENCUENTROS Y SEGUNDAS OPRT,Uno regresa a su ciudad natal y se encuentra con alguien que dejó atrás,drama,medio,"romance, amistad, familia",introspectivo
-14,REENCUENTROS Y SEGUNDAS OPRT,Vuelven a verse porque ahora trabajan en el mismo lugar,laboral,medio,"rivalidad, romance, amistad",tenso
-15,REENCUENTROS Y SEGUNDAS OPRT,Se reconocen por accidente en una sala de espera de hospital,drama,medio,"amistad, romance, familia",contenido
-16,REENCUENTROS Y SEGUNDAS OPRT,Un viejo mensaje nunca respondido reaparece y obliga a retomar contacto,emocional,medio,"romance, amistad",incómodo
-17,REENCUENTROS Y SEGUNDAS OPRT,"Deben colaborar por una herencia, propiedad o asunto familiar pendiente",conflicto,fuerte,"familia, rivalidad, romance",tenso
-18,REENCUENTROS Y SEGUNDAS OPRT,Se encuentran porque sus hijos ahora son amigos o compañeros de escuela,familiar,medio,"amistad, romance",agridulce
-19,REENCUENTROS Y SEGUNDAS OPRT,Una antigua promesa obliga a uno de los dos a buscar al otro,emocional,fuerte,"romance, amistad",intenso
-20,REENCUENTROS Y SEGUNDAS OPRT,Coinciden nuevamente en el mismo lugar donde todo terminó años atrás,drama,fuerte,"romance, amistad",nostálgico
+11,REENCUENTROS Y SEGUNDAS OPORTUNIDADES,Se reencuentran en el funeral de alguien que ambos quisieron,drama,fuerte,"amistad, romance, familia",melancólico
+12,REENCUENTROS Y SEGUNDAS OPORTUNIDADES,Coinciden años después en la boda de un amigo en común,social,medio,"amistad, romance",nostálgico
+13,REENCUENTROS Y SEGUNDAS OPORTUNIDADES,Uno regresa a su ciudad natal y se encuentra con alguien que dejó atrás,drama,medio,"romance, amistad, familia",introspectivo
+14,REENCUENTROS Y SEGUNDAS OPORTUNIDADES,Vuelven a verse porque ahora trabajan en el mismo lugar,laboral,medio,"rivalidad, romance, amistad",tenso
+15,REENCUENTROS Y SEGUNDAS OPORTUNIDADES,Se reconocen por accidente en una sala de espera de hospital,drama,medio,"amistad, romance, familia",contenido
+16,REENCUENTROS Y SEGUNDAS OPORTUNIDADES,Un viejo mensaje nunca respondido reaparece y obliga a retomar contacto,emocional,medio,"romance, amistad",incómodo
+17,REENCUENTROS Y SEGUNDAS OPORTUNIDADES,"Deben colaborar por una herencia, propiedad o asunto familiar pendiente",conflicto,fuerte,"familia, rivalidad, romance",tenso
+18,REENCUENTROS Y SEGUNDAS OPORTUNIDADES,Se encuentran porque sus hijos ahora son amigos o compañeros de escuela,familiar,medio,"amistad, romance",agridulce
+19,REENCUENTROS Y SEGUNDAS OPORTUNIDADES,Una antigua promesa obliga a uno de los dos a buscar al otro,emocional,fuerte,"romance, amistad",intenso
+20,REENCUENTROS Y SEGUNDAS OPORTUNIDADES,Coinciden nuevamente en el mismo lugar donde todo terminó años atrás,drama,fuerte,"romance, amistad",nostálgico
 21,TENSION ROMANTICA,"Deben fingir ser pareja durante una cena, evento o reunión familiar",romance,medio,"romance, conflicto",incómodo
 22,TENSION ROMANTICA,Comparten una noche larga de conversación después de evitarse durante meses,emocional,medio,"romance, amistad",íntimo
 23,TENSION ROMANTICA,"Uno cuida al otro después de una enfermedad, accidente o crisis personal",drama,medio,"romance, amistad",vulnerable
