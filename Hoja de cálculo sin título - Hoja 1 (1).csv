@@ -1,160 +1,264 @@
 ID,Categoría,Situación base,Subtipo,Intensidad,Compatible con,Tono
-1,CONOCER A ALGUIEN,Quedan atrapados juntos en un elevador durante una avería,casual,suave,"amistad, romance, rivalidad",incómodo
-2,CONOCER A ALGUIEN,Coinciden esperando un vuelo retrasado durante horas,casual,suave,"amistad, romance",melancólico
-3,CONOCER A ALGUIEN,Uno toma por error el pedido de comida del otro y deben buscarse,humor,suave,"amistad, romance",ligero
-4,CONOCER A ALGUIEN,Ambos llegan al mismo departamento en renta creyendo que era suyo,conflicto,medio,"amistad, rivalidad",tenso
-5,CONOCER A ALGUIEN,Se ven obligados a compartir mesa en una boda donde no conocen a casi nadie,social,suave,"amistad, romance",incómodo
-6,CONOCER A ALGUIEN,Un perro escapa y termina provocando que ambos tengan que perseguirlo juntos,humor,suave,"amistad, romance",divertido
-7,CONOCER A ALGUIEN,Coinciden repetidamente en la lavandería y comienzan a reconocerse,casual,suave,"amistad, romance",cotidiano
-8,CONOCER A ALGUIEN,Uno presencia una discusión vergonzosa del otro en público,drama,medio,"amistad, rivalidad, romance",incómodo
-9,CONOCER A ALGUIEN,"Se conocen durante una clase de prueba de cocina, pintura, yoga, etc.",casual,suave,"amistad, romance",relajante
-10,CONOCER A ALGUIEN,Ambos son enviados por error a la misma cita profesional o entrevista,laboral,medio,"rivalidad, amistad",tenso
-11,REENCUENTROS Y SEGUNDAS OPORTUNIDADES,Se reencuentran en el funeral de alguien que ambos quisieron,drama,fuerte,"amistad, romance, familia",melancólico
-12,REENCUENTROS Y SEGUNDAS OPORTUNIDADES,Coinciden años después en la boda de un amigo en común,social,medio,"amistad, romance",nostálgico
-13,REENCUENTROS Y SEGUNDAS OPORTUNIDADES,Uno regresa a su ciudad natal y se encuentra con alguien que dejó atrás,drama,medio,"romance, amistad, familia",introspectivo
-14,REENCUENTROS Y SEGUNDAS OPORTUNIDADES,Vuelven a verse porque ahora trabajan en el mismo lugar,laboral,medio,"rivalidad, romance, amistad",tenso
-15,REENCUENTROS Y SEGUNDAS OPORTUNIDADES,Se reconocen por accidente en una sala de espera de hospital,drama,medio,"amistad, romance, familia",contenido
-16,REENCUENTROS Y SEGUNDAS OPORTUNIDADES,Un viejo mensaje nunca respondido reaparece y obliga a retomar contacto,emocional,medio,"romance, amistad",incómodo
-17,REENCUENTROS Y SEGUNDAS OPORTUNIDADES,"Deben colaborar por una herencia, propiedad o asunto familiar pendiente",conflicto,fuerte,"familia, rivalidad, romance",tenso
-18,REENCUENTROS Y SEGUNDAS OPORTUNIDADES,Se encuentran porque sus hijos ahora son amigos o compañeros de escuela,familiar,medio,"amistad, romance",agridulce
-19,REENCUENTROS Y SEGUNDAS OPORTUNIDADES,Una antigua promesa obliga a uno de los dos a buscar al otro,emocional,fuerte,"romance, amistad",intenso
-20,REENCUENTROS Y SEGUNDAS OPORTUNIDADES,Coinciden nuevamente en el mismo lugar donde todo terminó años atrás,drama,fuerte,"romance, amistad",nostálgico
-21,TENSION ROMANTICA,"Deben fingir ser pareja durante una cena, evento o reunión familiar",romance,medio,"romance, conflicto",incómodo
-22,TENSION ROMANTICA,Comparten una noche larga de conversación después de evitarse durante meses,emocional,medio,"romance, amistad",íntimo
-23,TENSION ROMANTICA,"Uno cuida al otro después de una enfermedad, accidente o crisis personal",drama,medio,"romance, amistad",vulnerable
-24,TENSION ROMANTICA,Se besan por impulso y luego deben fingir que no significó nada,romance,fuerte,romance,tenso
-25,TENSION ROMANTICA,Trabajan demasiado cerca y la tensión comienza a ser evidente para otros,laboral,medio,"romance, rivalidad",contenido
-26,TENSION ROMANTICA,Una amistad demasiado cercana empieza a incomodar a quienes los rodean,emocional,medio,"amistad, romance",ambiguo
-27,TENSION ROMANTICA,Uno escucha accidentalmente una confesión que no estaba destinada para él,drama,fuerte,romance,intenso
-28,TENSION ROMANTICA,Deben compartir habitación durante un viaje que no salió como esperaban,social,medio,"romance, conflicto",incómodo
-29,TENSION ROMANTICA,Una despedida aparentemente casual se vuelve demasiado difícil de soltar,emocional,fuerte,romance,melancólico
-30,TENSION ROMANTICA,"Ambos saben que no deberían acercarse, pero siguen encontrando excusas para hacerlo",romance,fuerte,romance,contenido
-31,"CITAS, RELACIONES Y EX PAREJAS",Una cita a ciegas organizada por amigos sale peor —o mejor— de lo esperado,romance,suave,romance,incómodo
-32,"CITAS, RELACIONES Y EX PAREJAS",Se reencuentran como ex en una reunión donde ambos fingían haber seguido adelante,drama,medio,"romance, conflicto",tenso
-33,"CITAS, RELACIONES Y EX PAREJAS","Una pareja decide seguir viviendo junta después de terminar, al menos por un tiempo",social,fuerte,"romance, conflicto",incómodo
-34,"CITAS, RELACIONES Y EX PAREJAS",Empiezan a salir y uno descubre que el otro es amigo de su ex pareja,social,medio,"romance, conflicto",incómodo
-35,"CITAS, RELACIONES Y EX PAREJAS","Ya no son pareja, pero deben asistir juntos a un evento familiar para evitar preguntas",familiar,medio,"romance, conflicto",nostálgico
-36,"CITAS, RELACIONES Y EX PAREJAS","Después de años sin hablar, uno aparece pidiendo una segunda oportunidad",emocional,fuerte,romance,intenso
-37,"CITAS, RELACIONES Y EX PAREJAS",Ambos intentan demostrar que la ruptura no les afectó y ninguno lo logra,drama,medio,"romance, rivalidad",tenso
-38,"CITAS, RELACIONES Y EX PAREJAS",La relación reciente avanza demasiado rápido y los obliga a tomar decisiones incómodas,romance,medio,romance,vulnerable
-39,"CITAS, RELACIONES Y EX PAREJAS","La expareja debe colaborar por una mascota, un negocio o algo que aún comparten",conflicto,medio,"romance, rivalidad",agridulce
-40,"CITAS, RELACIONES Y EX PAREJAS",Uno regresa cuando el otro finalmente estaba empezando algo nuevo,drama,fuerte,romance,melancólico
-41,AMISTADES Y ALIANZAS,Dos personas muy distintas terminan siendo el único apoyo mutuo en un entorno nuevo,emocional,medio,"amistad, romance",cercano
-42,AMISTADES Y ALIANZAS,Se hacen amigos porque ambos detestan exactamente a la misma persona,humor,suave,"amistad, rivalidad",divertido
-43,AMISTADES Y ALIANZAS,Uno ayuda al otro a salir de una mala etapa sin pedir explicaciones,emocional,medio,"amistad, romance",cálido
-44,AMISTADES Y ALIANZAS,Una mentira pequeña obliga a ambos a sostener una historia juntos,secreto,medio,amistad,ligero
-45,AMISTADES Y ALIANZAS,Se convierten en confidentes después de compartir un secreto por accidente,emocional,medio,"amistad, romance",íntimo
-46,AMISTADES Y ALIANZAS,"Uno cubre al otro frente a su familia, trabajo o pareja y eso cambia la dinámica",emocional,medio,"amistad,romance",ambiguo
-47,AMISTADES Y ALIANZAS,Una amistad antigua se fortalece cuando ambos atraviesan una crisis al mismo tiempo,drama,medio,amistad,melancólico
-48,AMISTADES Y ALIANZAS,Se alían por conveniencia para resolver un problema que afecta a ambos,conflicto,medio,"amistad, rivalidad",práctico
-49,AMISTADES Y ALIANZAS,Una promesa hecha años atrás los obliga a mantenerse presentes en la vida del otro,emocional,fuerte,"amistad, romance",nostálgico
-50,AMISTADES Y ALIANZAS,"Todos creen que son pareja, pero ellos insisten en que solo son amigos",humor,suave,"amistad, romance",ambiguo
-51,RIVALIDADES Y CONFLICTOS,"Compiten por el mismo puesto, ascenso o reconocimiento profesional",laboral,medio,"rivalidad, romance",tenso
-52,RIVALIDADES Y CONFLICTOS,Una mala primera impresión convierte cada encuentro en una pequeña batalla,social,suave,"rivalidad, romance",sarcástico
-53,RIVALIDADES Y CONFLICTOS,Uno cree que el otro arruinó una oportunidad importante en su vida,drama,fuerte,"rivalidad, amistad",resentido
-54,RIVALIDADES Y CONFLICTOS,Deben colaborar en algo importante pese a no soportarse,social,medio,"rivalidad, romance",incómodo
-55,RIVALIDADES Y CONFLICTOS,Una competencia aparentemente trivial se vuelve demasiado personal,humor,suave,"rivalidad, amistad",desafiante
-56,RIVALIDADES Y CONFLICTOS,Sus familias arrastran un conflicto antiguo que termina afectándolos,familiar,fuerte,"rivalidad, romance",denso
-57,RIVALIDADES Y CONFLICTOS,Uno regresa ocupando el lugar que el otro creía suyo,laboral,fuerte,rivalidad,hostil
-58,RIVALIDADES Y CONFLICTOS,Una traición pasada nunca fue realmente perdonada,emocional,fuerte,"rivalidad, amistad, romance",amargo
-59,RIVALIDADES Y CONFLICTOS,"Ambos quieren proteger a la misma persona, pero de formas opuestas",drama,medio,"rivalidad, amistad",contenido
-60,RIVALIDADES Y CONFLICTOS,Un rumor mal contado los convierte en enemigos antes de conocerse bien,social,medio,"rivalidad, romance",incómodo
-61,"SECRETOS, MENTIRAS Y FAVORES INCOMODOS",Uno descubre accidentalmente un secreto que el otro ha ocultado durante años,drama,fuerte,"amistad, rivalidad, romance",tenso
-62,"SECRETOS, MENTIRAS Y FAVORES INCOMODOS","Deben fingir una relación, parentesco o acuerdo por conveniencia",secreto,medio,"romance, amistad, rivalidad",incómodo
-63,"SECRETOS, MENTIRAS Y FAVORES INCOMODOS",Uno pide ayuda para ocultar algo que no puede salir a la luz,secreto,medio,"amistad, romance",ambiguo
-64,"SECRETOS, MENTIRAS Y FAVORES INCOMODOS",Una deuda del pasado obliga a devolver un favor que nadie quería cobrar,drama,fuerte,"amistad, rivalidad",pesado
-65,"SECRETOS, MENTIRAS Y FAVORES INCOMODOS",Ambos saben algo comprometedor del otro y ninguno puede hablar primero,conflicto,fuerte,"rivalidad, romance",contenido
-66,"SECRETOS, MENTIRAS Y FAVORES INCOMODOS",Una mentira pequeña se vuelve imposible de sostener y arrastra a más personas,drama,medio,"amistad, romance",caótico
-67,"SECRETOS, MENTIRAS Y FAVORES INCOMODOS",Uno necesita que el otro lo acompañe a enfrentar una situación vergonzosa o delicada,emocional,medio,"amistad, romance",incómodo
-68,"SECRETOS, MENTIRAS Y FAVORES INCOMODOS",Una confesión hecha en mal momento cambia por completo la relación,emocional,fuerte,"romance, amistad",intenso
-69,"SECRETOS, MENTIRAS Y FAVORES INCOMODOS","Un mensaje, carta o archivo termina en manos equivocadas",drama,medio,"amistad, romance, rivalidad",tenso
-70,"SECRETOS, MENTIRAS Y FAVORES INCOMODOS",Alguien del pasado reaparece sabiendo exactamente lo que debía permanecer oculto,drama,fuerte,"rivalidad, familia, romance",amenazante
-71,FAMILIA Y RELACIONES PERSONALES,Una reunión familiar obliga a convivir con personas que llevan años evitándose,familiar,medio,"familia, romance",denso
-72,FAMILIA Y RELACIONES PERSONALES,Un secreto guardado por años sale a la luz durante una celebración importante,drama,fuerte,"familia, rivalidad",denso
-73,FAMILIA Y RELACIONES PERSONALES,Uno debe hacerse cargo temporalmente de un familiar con quien nunca tuvo una buena relación,social,medio,familia,incómodo
-74,FAMILIA Y RELACIONES PERSONALES,La aparición de un familiar desconocido altera por completo la dinámica existente,drama,fuerte,"familia, rivalidad",desconcertante
-75,FAMILIA Y RELACIONES PERSONALES,Dos hermanos deben decidir juntos qué hacer con una herencia complicada,conflicto,medio,"familia, rivalidad",contenido
-76,FAMILIA Y RELACIONES PERSONALES,Una figura parental reaparece cuando ya parecía demasiado tarde,emocional,fuerte,familia,melancólico
-77,FAMILIA Y RELACIONES PERSONALES,Alguien debe presentarle a su familia a una persona importante antes de estar realmente listo,social,medio,"romance, familia",incómodo
-78,FAMILIA Y RELACIONES PERSONALES,Una tradición familiar genera más tensión que unión entre todos,social,suave,familia,agridulce
-79,FAMILIA Y RELACIONES PERSONALES,Cuidar a un familiar enfermo reabre conflictos que nadie había resuelto,drama,fuerte,"familia, amistad",pesado
-80,FAMILIA Y RELACIONES PERSONALES,Dos personas descubren que sus familias están conectadas de una manera inesperada,drama,medio,"romance, amistad, familia",sorprendente
-81,"CRIANZA, HIJOS Y RESPONSABILIDADES",Dos adultos deben coordinarse por el bienestar de un hijo aunque su relación personal sea complicada,familiar,medio,"familiar, romance, conflicto",tenso
-82,"CRIANZA, HIJOS Y RESPONSABILIDADES",Una persona empieza a sospechar que su familia le oculta algo importante,drama,fuerte,familia,contenido
-83,"CRIANZA, HIJOS Y RESPONSABILIDADES","Una niñera, tutor o cuidador termina involucrándose más de lo esperado en la dinámica familiar",social,medio,"familia, amistad",cercano
-84,"CRIANZA, HIJOS Y RESPONSABILIDADES",Una reunión escolar obliga a coincidir a personas que preferirían no volver a verse,social,medio,"familia, romance, rivalidad",incómodo
-85,"CRIANZA, HIJOS Y RESPONSABILIDADES",La llegada inesperada de un embarazo cambia planes que parecían ya definidos,drama,fuerte,"romance, familia",vulnerable
-86,"CRIANZA, HIJOS Y RESPONSABILIDADES",Hermanos adultos deben decidir quién se hará cargo de un familiar dependiente,conflicto,fuerte,"familia, rivalidad",pesado
-87,"CRIANZA, HIJOS Y RESPONSABILIDADES",Un niño (PNJ) genera un vínculo inesperado entre dos personas que apenas se toleraban,emocional,suave,"amistad, romance",cálido
-88,"CRIANZA, HIJOS Y RESPONSABILIDADES",Una figura parental ausente intenta recuperar espacio cuando ya todo cambió,drama,fuerte,familia,melancólico
-89,"CRIANZA, HIJOS Y RESPONSABILIDADES","Una decisión importante sobre adopción, custodia o crianza obliga a todos a tomar partido",conflicto,fuerte,"familia, romance",intenso
-90,"CRIANZA, HIJOS Y RESPONSABILIDADES",Cuidar juntos a una mascota o una responsabilidad compartida termina revelando dinámicas más profundas,casual,suave,"amistad, romance",cotidiano
-91,VECINOS Y CONVIVENCIA,Una fuga de agua obliga a uno a quedarse temporalmente en el departamento del otro,social,medio,"amistad, romance, rivalidad",incómodo
-92,VECINOS Y CONVIVENCIA,El comité del edificio o vecinal los arrastra a resolver juntos un problema que nadie quiere atender,social,suave,"amistad, rivalidad",cotidiano
-93,VECINOS Y CONVIVENCIA,Uno trabaja de noche y el otro madruga; la guerra silenciosa por el ruido se vuelve personal,conflicto,medio,"rivalidad, romance",sarcástico
-94,VECINOS Y CONVIVENCIA,Un paquete importante llega al departamento equivocado y desencadena más de una visita incómoda,casual,suave,"amistad, romance",ligero
-95,VECINOS Y CONVIVENCIA,Terminan compartiendo una mascota de forma accidental después de que un animal aparece entre ambos hogares,humor,suave,"amistad, romance",divertido
-96,VECINOS Y CONVIVENCIA,Una fiesta en el edificio termina revelando secretos que nadie esperaba escuchar,drama,medio,"amistad, rivalidad, romance",caótico
-97,VECINOS Y CONVIVENCIA,Un nuevo inquilino altera por completo la dinámica tranquila —o tensa— que ya existía,drama,medio,"amistad, rivalidad, romance",caótico
-98,VECINOS Y CONVIVENCIA,"Dos personas que se odian deben fingir llevarse bien frente a propietarios, familiares o visitas importantes",drama,medio,rivalidad,contenido
-99,VECINOS Y CONVIVENCIA,Un problema de estacionamiento se convierte en una rivalidad absurda entre varios residentes,humor,suave,"rivalidad, amistad",desafiante
-100,VECINOS Y CONVIVENCIA,"Durante un apagón, varios vecinos terminan conviviendo más de lo esperado",social,medio,"amistad, romance, familia",cotidiano
-101,"TRABAJO, UNIVERSIDAD Y VIDA PROF",Deben cubrir juntos una crisis inesperada en el trabajo justo cuando nadie más puede hacerlo,social,medio,"amistad, rivalidad, romance",tenso
-102,"TRABAJO, UNIVERSIDAD Y VIDA PROF",Un proyecto grupal universitario los obliga a depender el uno del otro,social,medio,"amistad, rivalidad, romance",incómodo
-103,"TRABAJO, UNIVERSIDAD Y VIDA PROF","Uno descubre que su nuevo jefe, profesor o supervisor es alguien de su pasado",drama,medio,"rivalidad, romance",contenido
-104,"TRABAJO, UNIVERSIDAD Y VIDA PROF",Una recomendación profesional pone a uno en deuda con alguien a quien no quería deber nada,emocional,suave,"amistad, rivalidad",incómodo
-105,"TRABAJO, UNIVERSIDAD Y VIDA PROF","Un cliente, paciente o alumno genera un vínculo inesperado entre ambos",emocional,suave,"amistad, romance",cercano
-106,"TRABAJO, UNIVERSIDAD Y VIDA PROF",Deben mantener una imagen profesional mientras su conflicto personal empeora,drama,fuerte,"rivalidad, romance",tenso
-107,"TRABAJO, UNIVERSIDAD Y VIDA PROF","Una denuncia, queja o problema administrativo obliga a todos a tomar partido",conflicto,fuerte,"rivalidad, amistad",pesado
-108,"TRABAJO, UNIVERSIDAD Y VIDA PROF",Uno ayuda al otro a ocultar un error que podría costarle la carrera,drama,fuerte,"amistad, romance",peligroso
-109,"TRABAJO, UNIVERSIDAD Y VIDA PROF",Una mentoría profesional empieza a volverse demasiado personal,emocional,medio,"amistad, romance",ambiguo
-110,"TRABAJO, UNIVERSIDAD Y VIDA PROF",El cierre de una etapa académica o laboral obliga a decidir qué relaciones continúan fuera de ese espacio,emocional,fuerte,"amistad, romance",melancólico
-111,SITUACIONES O EVENTOS GRUPALES,Un viaje entre amigos empieza como descanso y termina sacando viejos resentimientos a la superficie,social,medio,"amistad, romance, rivalidad",caótico
-112,SITUACIONES O EVENTOS GRUPALES,La lectura de un testamento reúne a varios familiares con intereses completamente opuestos,drama,fuerte,"familia, rivalidad",denso
-113,SITUACIONES O EVENTOS GRUPALES,Durante una despedida de soltero o soltera sucede una revelación que cambiará la dinámica del grupo,drama,medio,"amistad,rivalidad, romance",caótico
-114,SITUACIONES O EVENTOS GRUPALES,"Un grupo de apoyo, terapia o actividad compartida conecta a personas que jamás se habrían buscado por su cuenta",emocional,medio,"amistad, romance",vulnerable
-115,SITUACIONES O EVENTOS GRUPALES,"Una reunión de exalumnos revive antiguas alianzas, rivalidades y asuntos no resueltos",drama,medio,"amistad, romance, rivalidad",nostálgico
-116,SITUACIONES O EVENTOS GRUPALES,El final de la noche deja a dos personas teniendo la conversación que evitaron durante todo un evento,emocional,medio,"romance, amistad",íntimo
-117,SITUACIONES O EVENTOS GRUPALES,Una celebración de cumpleaños aparentemente simple termina en una discusión inesperada,social,suave,"familia, amistad",incómodo
-118,SITUACIONES O EVENTOS GRUPALES,"Durante una reunión familiar, alguien conecta con una persona que resulta ser la nueva pareja de uno de sus primos",drama,suave,"familia, amistad, romance",ambiguo
-119,SITUACIONES O EVENTOS GRUPALES,"Un grupo de amigos organiza una intervención para alguien que claramente necesita ayuda, aunque nadie sabe realmente cómo hacerlo",emocional,medio,"amistad, familia",incómodo
-120,"CRISIS PERSONALES, IDENTIDAD Y PROCESOS DE CAMBIO",Una pareja enfrenta el desgaste emocional de intentar tener hijos sin éxito,drama,fuerte,"romance, familia",vulnerable
-121,"CRISIS PERSONALES, IDENTIDAD Y PROCESOS DE CAMBIO",Un embarazo inesperado obliga a replantear una relación que parecía estable,emocional,fuerte,"romance, familia",incierto
-122,"CRISIS PERSONALES, IDENTIDAD Y PROCESOS DE CAMBIO",Alguien comienza a cuestionar una vida que construyó por costumbre y no por deseo,emocional,medio,romance,melancólico
-123,"CRISIS PERSONALES, IDENTIDAD Y PROCESOS DE CAMBIO",Una persona atraviesa un duelo que nadie a su alrededor parece saber acompañar,drama,fuerte,"amistad, familia",pesado
-124,"CRISIS PERSONALES, IDENTIDAD Y PROCESOS DE CAMBIO","Una crisis de ansiedad, depresión o agotamiento obliga a aceptar ayuda por primera vez",emocional,fuerte,"amistad, romance, familia",vulnerable
-125,"CRISIS PERSONALES, IDENTIDAD Y PROCESOS DE CAMBIO","Después de años de negación, alguien empieza a confrontar su orientación sexual y lo que eso implica",emocional,fuerte,romance,íntimo
-126,"CRISIS PERSONALES, IDENTIDAD Y PROCESOS DE CAMBIO",Una separación o divorcio obliga a reconstruir una identidad fuera de la relación,drama,medio,"romance, amistad",agridulce
-127,"CRISIS PERSONALES, IDENTIDAD Y PROCESOS DE CAMBIO",Una enfermedad propia o de alguien cercano cambia por completo las prioridades de todos,drama,fuerte,"familia, amistad, romance",intenso
-128,"CRISIS PERSONALES, IDENTIDAD Y PROCESOS DE CAMBIO","El miedo a envejecer, quedarse solo o sentir que “ya es tarde” empieza a afectar decisiones importantes",emocional,medio,"personal, romance",melancólico
-129,"CRISIS PERSONALES, IDENTIDAD Y PROCESOS DE CAMBIO","Alguien decide empezar de nuevo en otra ciudad, trabajo o estilo de vida sin saber realmente quién será después",emocional,medio,"amistad, romance",esperanzador
-130,"CRISIS PERSONALES, IDENTIDAD Y PROCESOS DE CAMBIO","Un matrimonio que parecía estable se sostiene únicamente por costumbre, silencio y miedo a empezar de nuevo",drama,fuerte,"romance, familia",asfixiante
-131,"CRISIS PERSONALES, IDENTIDAD Y PROCESOS DE CAMBIO",Una persona intenta mantenerse sobria mientras todo a su alrededor parece empujarla de vuelta a viejos hábitos,crisis,fuerte,"personal, romance, amistad",frágil
-132,"CRISIS PERSONALES, IDENTIDAD Y PROCESOS DE CAMBIO","Después de tomar una decisión importante, alguien empieza a preguntarse si arruinó su propia vida",emocional,fuerte,"personal, romance",introspectivo
-133,"CRISIS PERSONALES, IDENTIDAD Y PROCESOS DE CAMBIO","Una relación prohibida obliga a elegir entre deseo, lealtad y las consecuencias inevitables",romance,fuerte,romance,intenso
-134,"CRISIS PERSONALES, IDENTIDAD Y PROCESOS DE CAMBIO",Alguien descubre que ha construido toda su vida alrededor de expectativas ajenas y no sabe cómo salir de ahí,emocional,fuerte,"personal, familiar",vacío
-135,"CRISIS PERSONALES, IDENTIDAD Y PROCESOS DE CAMBIO",Una recaída emocional o adictiva destruye meses —o años— de aparente estabilidad,crisis,fuerte,"amistad, romance",devastador
-136,"CRISIS PERSONALES, IDENTIDAD Y PROCESOS DE CAMBIO",Una persona empieza a aceptar que nunca quiso la vida que dijo querer durante años,crisis,medio,romance,silencioso
-137,"CRISIS PERSONALES, IDENTIDAD Y PROCESOS DE CAMBIO",Volver a ver a alguien del pasado revive una versión de sí mismo que creía enterrada,emocional,medio,"romance, amistad",nostálgico
-138,"CRISIS PERSONALES, IDENTIDAD Y PROCESOS DE CAMBIO","Una infidelidad no destruye la relación de inmediato, pero obliga a decidir qué significa realmente quedarse",drama,fuerte,"romance, familia",amargo
-139,"CRISIS PERSONALES, IDENTIDAD Y PROCESOS DE CAMBIO",Alguien exitoso en apariencia empieza a desmoronarse en privado por la presión de sostener esa imagen,crisis,fuerte,"amistad, trabajo, romance",contenido
-140,"PODER, DINERO, REPUTACIÓN Y CONSECUENCIAS",La lectura de un testamento convierte una reunión familiar en una guerra silenciosa,conflicto,fuerte,"familia, rivalidad",denso
-141,"PODER, DINERO, REPUTACIÓN Y CONSECUENCIAS",Un divorcio empieza a volverse más una negociación de poder que una separación emocional,conflicto,fuerte,"romance, conflicto",amargo
-142,"PODER, DINERO, REPUTACIÓN Y CONSECUENCIAS","Un rumor sobre una infidelidad, fraude o escándalo amenaza con destruir una imagen pública cuidadosamente construida",poder,fuerte,"romance, rivalidad, familia",tenso
-143,"PODER, DINERO, REPUTACIÓN Y CONSECUENCIAS",Dos personas deben seguir trabajando juntas aunque una de ellas descubrió una traición financiera importante,negocios,medio,"rivalidad, amistad",contenido
-144,"PODER, DINERO, REPUTACIÓN Y CONSECUENCIAS",Una deuda antigua regresa en el peor momento posible y obliga a pedir ayuda a quien menos quería acudir,conflicto,medio,"amistad, rivalidad",incómodo
-145,"PODER, DINERO, REPUTACIÓN Y CONSECUENCIAS",Un negocio familiar pone en riesgo la estabilidad financiera de una familia,conflicto,fuerte,"familia, rivalidad",pesado
-146,"PODER, DINERO, REPUTACIÓN Y CONSECUENCIAS","Una demanda, denuncia o problema legal obliga a todos a elegir de qué lado están",conflicto,fuerte,"familia, amistad, rivalidad",hostil
-147,"PODER, DINERO, REPUTACIÓN Y CONSECUENCIAS",Mantener las apariencias sociales empieza a costar más de lo que realmente pueden sostener,poder,medio,"familia, rivalidad",asfixiante
-148,"PODER, DINERO, REPUTACIÓN Y CONSECUENCIAS",Una alianza por conveniencia económica termina generando una cercanía que nadie esperaba,poder,medio,"familia, romance",ambiguo
-149,"PODER, DINERO, REPUTACIÓN Y CONSECUENCIAS","Alguien descubre que su apellido, su familia o su prestigio pesa más que cualquier decisión personal",poder,fuerte,"familia, romance",resignado
-150,"DUELO, CRISIS PERSONALES Y SANACIÓN",Dos personas que amaban a alguien de formas distintas deben aprender a convivir con la misma pérdida,drama,fuerte,"amistad, familia, romance",melancólico
-151,"DUELO, CRISIS PERSONALES Y SANACIÓN","Volver a una casa, ciudad o rutina después de una pérdida hace evidente todo lo que ya no existe",drama,medio,"personal, familiar",vacío
-152,"DUELO, CRISIS PERSONALES Y SANACIÓN",Una amistad se desgasta porque uno está intentando sobrevivir y el otro no sabe cómo acompañarlo,emocional,medio,"amistad, familia",silencioso
-153,"DUELO, CRISIS PERSONALES Y SANACIÓN","Después de tocar fondo, alguien debe aceptar ayuda de una persona a la que había alejado",crisis,fuerte,"amistad, romance",vulnerable
-154,"DUELO, CRISIS PERSONALES Y SANACIÓN",Una persona exitosa en apariencia empieza a cuestionar si realmente está viviendo la vida que quería,crisis,medio,personal,introspectivo
-155,"DUELO, CRISIS PERSONALES Y SANACIÓN",Un reencuentro inesperado obliga a enfrentar una versión de sí mismo que preferiría olvidar,emocional,medio,"romance, amistad",incómodo
-156,"DUELO, CRISIS PERSONALES Y SANACIÓN",Aprender a convivir con una nueva limitación física o emocional cambia todas las relaciones alrededor,drama,fuerte,"familia, romance, amistad",intenso
-157,"DUELO, CRISIS PERSONALES Y SANACIÓN",Una conversación pendiente con alguien que ya no está sigue afectando cada decisión importante,drama,fuerte,"personal, familia",pesado
-158,"DUELO, CRISIS PERSONALES Y SANACIÓN",Intentar perdonarse a uno mismo resulta más difícil que perdonar a cualquier otra persona,emocional,fuerte,"personal, familia, amistad",íntimo
-159,"DUELO, CRISIS PERSONALES Y SANACIÓN",Alguien que siempre fue el sostén de todos finalmente se derrumba cuando nadie lo esperaba,crisis,fuerte,"familia, amistad, romance",contenido
+1,Conocer a Alguien,Quedan atrapados juntos en un elevador durante una avería,casual,suave,"amistad, romance, rivalidad",incómodo
+2,Conocer a Alguien,Coinciden esperando un vuelo retrasado durante horas,casual,suave,"amistad, romance",melancólico
+3,Conocer a Alguien,Uno toma por error el pedido de comida del otro y deben buscarse,humor,suave,"amistad, romance",ligero
+4,Conocer a Alguien,Ambos llegan al mismo departamento en renta creyendo que era suyo,conflicto,medio,"amistad, rivalidad",tenso
+5,Conocer a Alguien,Se ven obligados a compartir mesa en una boda donde no conocen a casi nadie,social,suave,"amistad, romance",incómodo
+6,Conocer a Alguien,Un perro escapa y termina provocando que ambos tengan que perseguirlo juntos,humor,suave,"amistad, romance",divertido
+7,Conocer a Alguien,Coinciden repetidamente en la lavandería y comienzan a reconocerse,casual,suave,"amistad, romance",cotidiano
+8,Conocer a Alguien,Uno presencia una discusión vergonzosa del otro en público,drama,medio,"amistad, rivalidad, romance",incómodo
+9,Conocer a Alguien,"Se conocen durante una clase de prueba de cocina, pintura, yoga, etc.",casual,suave,"amistad, romance",relajante
+10,Conocer a Alguien,Ambos son enviados por error a la misma cita profesional o entrevista,laboral,medio,"rivalidad, amistad",tenso
+11,Reencuentros y segundas oportunidades,Se reencuentran en el funeral de alguien que ambos quisieron,drama,fuerte,"amistad, romance, familia",melancólico
+12,Reencuentros y segundas oportunidades,Coinciden años después en la boda de un amigo en común,social,medio,"amistad, romance",nostálgico
+13,Reencuentros y segundas oportunidades,Uno regresa a su ciudad natal y se encuentra con alguien que dejó atrás,drama,medio,"romance, amistad, familia",introspectivo
+14,Reencuentros y segundas oportunidades,Vuelven a verse porque ahora trabajan en el mismo lugar,laboral,medio,"rivalidad, romance, amistad",tenso
+15,Reencuentros y segundas oportunidades,Se reconocen por accidente en una sala de espera de hospital,drama,medio,"amistad, romance, familia",contenido
+16,Reencuentros y segundas oportunidades,Un viejo mensaje nunca respondido reaparece y obliga a retomar contacto,emocional,medio,"romance, amistad",incómodo
+17,Reencuentros y segundas oportunidades,"Deben colaborar por una herencia, propiedad o asunto familiar pendiente",conflicto,fuerte,"familia, rivalidad, romance",tenso
+18,Reencuentros y segundas oportunidades,Se encuentran porque sus hijos ahora son amigos o compañeros de escuela,familiar,medio,"amistad, romance",agridulce
+19,Reencuentros y segundas oportunidades,Una antigua promesa obliga a uno de los dos a buscar al otro,emocional,fuerte,"romance, amistad",intenso
+20,Reencuentros y segundas oportunidades,Coinciden nuevamente en el mismo lugar donde todo terminó años atrás,drama,fuerte,"romance, amistad",nostálgico
+21,Tensión romántica,"Deben fingir ser pareja durante una cena, evento o reunión familiar",romance,medio,"romance, conflicto",incómodo
+22,Tensión romántica,Comparten una noche larga de conversación después de evitarse durante meses,emocional,medio,"romance, amistad",íntimo
+23,Tensión romántica,"Uno cuida al otro después de una enfermedad, accidente o crisis personal",drama,medio,"romance, amistad",vulnerable
+24,Tensión romántica,Se besan por impulso y luego deben fingir que no significó nada,romance,fuerte,romance,tenso
+25,Tensión romántica,Trabajan demasiado cerca y la tensión comienza a ser evidente para otros,laboral,medio,"romance, rivalidad",contenido
+26,Tensión romántica,Una amistad demasiado cercana empieza a incomodar a quienes los rodean,emocional,medio,"amistad, romance",ambiguo
+27,Tensión romántica,Uno escucha accidentalmente una confesión que no estaba destinada para él,drama,fuerte,romance,intenso
+28,Tensión romántica,Deben compartir habitación durante un viaje que no salió como esperaban,social,medio,"romance, conflicto",incómodo
+29,Tensión romántica,Una despedida aparentemente casual se vuelve demasiado difícil de soltar,emocional,fuerte,romance,melancólico
+30,Tensión romántica,"Ambos saben que no deberían acercarse, pero siguen encontrando excusas para hacerlo",romance,fuerte,romance,contenido
+31,"Citas, relaciones  y ex parejas",Una cita a ciegas organizada por amigos sale peor —o mejor— de lo esperado,romance,suave,romance,incómodo
+32,"Citas, relaciones  y ex parejas",Se reencuentran como ex en una reunión donde ambos fingían haber seguido adelante,drama,medio,"romance, conflicto",tenso
+33,"Citas, relaciones  y ex parejas","Una pareja decide seguir viviendo junta después de terminar, al menos por un tiempo",social,fuerte,"romance, conflicto",incómodo
+34,"Citas, relaciones  y ex parejas",Empiezan a salir y uno descubre que el otro es amigo de su ex pareja,social,medio,"romance, conflicto",incómodo
+35,"Citas, relaciones  y ex parejas","Ya no son pareja, pero deben asistir juntos a un evento familiar para evitar preguntas",familiar,medio,"romance, conflicto",nostálgico
+36,"Citas, relaciones  y ex parejas","Después de años sin hablar, uno aparece pidiendo una segunda oportunidad",emocional,fuerte,romance,intenso
+37,"Citas, relaciones  y ex parejas",Ambos intentan demostrar que la ruptura no les afectó y ninguno lo logra,drama,medio,"romance, rivalidad",tenso
+38,"Citas, relaciones  y ex parejas",La relación reciente avanza demasiado rápido y los obliga a tomar decisiones incómodas,romance,medio,romance,vulnerable
+39,"Citas, relaciones  y ex parejas","La expareja debe colaborar por una mascota, un negocio o algo que aún comparten",conflicto,medio,"romance, rivalidad",agridulce
+40,"Citas, relaciones  y ex parejas",Uno regresa cuando el otro finalmente estaba empezando algo nuevo,drama,fuerte,romance,melancólico
+41,Amistades y alianzas,Dos personas muy distintas terminan siendo el único apoyo mutuo en un entorno nuevo,emocional,medio,"amistad, romance",cercano
+42,Amistades y alianzas,Se hacen amigos porque ambos detestan exactamente a la misma persona,humor,suave,"amistad, rivalidad",divertido
+43,Amistades y alianzas,Uno ayuda al otro a salir de una mala etapa sin pedir explicaciones,emocional,medio,"amistad, romance",cálido
+44,Amistades y alianzas,Una mentira pequeña obliga a ambos a sostener una historia juntos,secreto,medio,amistad,ligero
+45,Amistades y alianzas,Se convierten en confidentes después de compartir un secreto por accidente,emocional,medio,"amistad, romance",íntimo
+46,Amistades y alianzas,"Uno cubre al otro frente a su familia, trabajo o pareja y eso cambia la dinámica",emocional,medio,"amistad,romance",ambiguo
+47,Amistades y alianzas,Una amistad antigua se fortalece cuando ambos atraviesan una crisis al mismo tiempo,drama,medio,amistad,melancólico
+48,Amistades y alianzas,Se alían por conveniencia para resolver un problema que afecta a ambos,conflicto,medio,"amistad, rivalidad",práctico
+49,Amistades y alianzas,Una promesa hecha años atrás los obliga a mantenerse presentes en la vida del otro,emocional,fuerte,"amistad, romance",nostálgico
+50,Amistades y alianzas,"Todos creen que son pareja, pero ellos insisten en que solo son amigos",humor,suave,"amistad, romance",ambiguo
+51,Rivalidades y conflictos,"Compiten por el mismo puesto, ascenso o reconocimiento profesional",laboral,medio,"rivalidad, romance",tenso
+52,Rivalidades y conflictos,Una mala primera impresión convierte cada encuentro en una pequeña batalla,social,suave,"rivalidad, romance",sarcástico
+53,Rivalidades y conflictos,Uno cree que el otro arruinó una oportunidad importante en su vida,drama,fuerte,"rivalidad, amistad",resentido
+54,Rivalidades y conflictos,Deben colaborar en algo importante pese a no soportarse,social,medio,"rivalidad, romance",incómodo
+55,Rivalidades y conflictos,Una competencia aparentemente trivial se vuelve demasiado personal,humor,suave,"rivalidad, amistad",desafiante
+56,Rivalidades y conflictos,Sus familias arrastran un conflicto antiguo que termina afectándolos,familiar,fuerte,"rivalidad, romance",denso
+57,Rivalidades y conflictos,Uno regresa ocupando el lugar que el otro creía suyo,laboral,fuerte,rivalidad,hostil
+58,Rivalidades y conflictos,Una traición pasada nunca fue realmente perdonada,emocional,fuerte,"rivalidad, amistad, romance",amargo
+59,Rivalidades y conflictos,"Ambos quieren proteger a la misma persona, pero de formas opuestas",drama,medio,"rivalidad, amistad",contenido
+60,Rivalidades y conflictos,Un rumor mal contado los convierte en enemigos antes de conocerse bien,social,medio,"rivalidad, romance",incómodo
+61,"Secretos, mentiras y favores incómodos",Uno descubre accidentalmente un secreto que el otro ha ocultado durante años,drama,fuerte,"amistad, rivalidad, romance",tenso
+62,"Secretos, mentiras y favores incómodos","Deben fingir una relación, parentesco o acuerdo por conveniencia",secreto,medio,"romance, amistad, rivalidad",incómodo
+63,"Secretos, mentiras y favores incómodos",Uno pide ayuda para ocultar algo que no puede salir a la luz,secreto,medio,"amistad, romance",ambiguo
+64,"Secretos, mentiras y favores incómodos",Una deuda del pasado obliga a devolver un favor que nadie quería cobrar,drama,fuerte,"amistad, rivalidad",pesado
+65,"Secretos, mentiras y favores incómodos",Ambos saben algo comprometedor del otro y ninguno puede hablar primero,conflicto,fuerte,"rivalidad, romance",contenido
+66,"Secretos, mentiras y favores incómodos",Una mentira pequeña se vuelve imposible de sostener y arrastra a más personas,drama,medio,"amistad, romance",caótico
+67,"Secretos, mentiras y favores incómodos",Uno necesita que el otro lo acompañe a enfrentar una situación vergonzosa o delicada,emocional,medio,"amistad, romance",incómodo
+68,"Secretos, mentiras y favores incómodos",Una confesión hecha en mal momento cambia por completo la relación,emocional,fuerte,"romance, amistad",intenso
+69,"Secretos, mentiras y favores incómodos","Un mensaje, carta o archivo termina en manos equivocadas",drama,medio,"amistad, romance, rivalidad",tenso
+70,"Secretos, mentiras y favores incómodos",Alguien del pasado reaparece sabiendo exactamente lo que debía permanecer oculto,drama,fuerte,"rivalidad, familia, romance",amenazante
+71,Familia y relaciones personales,Una reunión familiar obliga a convivir con personas que llevan años evitándose,familiar,medio,"familia, romance",denso
+72,Familia y relaciones personales,Un secreto guardado por años sale a la luz durante una celebración importante,drama,fuerte,"familia, rivalidad",denso
+73,Familia y relaciones personales,Uno debe hacerse cargo temporalmente de un familiar con quien nunca tuvo una buena relación,social,medio,familia,incómodo
+74,Familia y relaciones personales,La aparición de un familiar desconocido altera por completo la dinámica existente,drama,fuerte,"familia, rivalidad",desconcertante
+75,Familia y relaciones personales,Dos hermanos deben decidir juntos qué hacer con una herencia complicada,conflicto,medio,"familia, rivalidad",contenido
+76,Familia y relaciones personales,Una figura parental reaparece cuando ya parecía demasiado tarde,emocional,fuerte,familia,melancólico
+77,Familia y relaciones personales,Alguien debe presentarle a su familia a una persona importante antes de estar realmente listo,social,medio,"romance, familia",incómodo
+78,Familia y relaciones personales,Una tradición familiar genera más tensión que unión entre todos,social,suave,familia,agridulce
+79,Familia y relaciones personales,Cuidar a un familiar enfermo reabre conflictos que nadie había resuelto,drama,fuerte,"familia, amistad",pesado
+80,Familia y relaciones personales,Dos personas descubren que sus familias están conectadas de una manera inesperada,drama,medio,"romance, amistad, familia",sorprendente
+81,"Crianza, hijos y responsabilidades",Dos adultos deben coordinarse por el bienestar de un hijo aunque su relación personal sea complicada,familiar,medio,"familiar, romance, conflicto",tenso
+82,"Crianza, hijos y responsabilidades",Una persona empieza a sospechar que su familia le oculta algo importante,drama,fuerte,familia,contenido
+83,"Crianza, hijos y responsabilidades","Una niñera, tutor o cuidador termina involucrándose más de lo esperado en la dinámica familiar",social,medio,"familia, amistad",cercano
+84,"Crianza, hijos y responsabilidades",Una reunión escolar obliga a coincidir a personas que preferirían no volver a verse,social,medio,"familia, romance, rivalidad",incómodo
+85,"Crianza, hijos y responsabilidades",La llegada inesperada de un embarazo cambia planes que parecían ya definidos,drama,fuerte,"romance, familia",vulnerable
+86,"Crianza, hijos y responsabilidades",Hermanos adultos deben decidir quién se hará cargo de un familiar dependiente,conflicto,fuerte,"familia, rivalidad",pesado
+87,"Crianza, hijos y responsabilidades",Un niño (PNJ) genera un vínculo inesperado entre dos personas que apenas se toleraban,emocional,suave,"amistad, romance",cálido
+88,"Crianza, hijos y responsabilidades",Una figura parental ausente intenta recuperar espacio cuando ya todo cambió,drama,fuerte,familia,melancólico
+89,"Crianza, hijos y responsabilidades","Una decisión importante sobre adopción, custodia o crianza obliga a todos a tomar partido",conflicto,fuerte,"familia, romance",intenso
+90,"Crianza, hijos y responsabilidades",Cuidar juntos a una mascota o una responsabilidad compartida termina revelando dinámicas más profundas,casual,suave,"amistad, romance",cotidiano
+91,Vecinos y convivencia,Una fuga de agua obliga a uno a quedarse temporalmente en el departamento del otro,social,medio,"amistad, romance, rivalidad",incómodo
+92,Vecinos y convivencia,El comité del edificio o vecinal los arrastra a resolver juntos un problema que nadie quiere atender,social,suave,"amistad, rivalidad",cotidiano
+93,Vecinos y convivencia,Uno trabaja de noche y el otro madruga; la guerra silenciosa por el ruido se vuelve personal,conflicto,medio,"rivalidad, romance",sarcástico
+94,Vecinos y convivencia,Un paquete importante llega al departamento equivocado y desencadena más de una visita incómoda,casual,suave,"amistad, romance",ligero
+95,Vecinos y convivencia,Terminan compartiendo una mascota de forma accidental después de que un animal aparece entre ambos hogares,humor,suave,"amistad, romance",divertido
+96,Vecinos y convivencia,Una fiesta en el edificio termina revelando secretos que nadie esperaba escuchar,drama,medio,"amistad, rivalidad, romance",caótico
+97,Vecinos y convivencia,Un nuevo inquilino altera por completo la dinámica tranquila —o tensa— que ya existía,drama,medio,"amistad, rivalidad, romance",caótico
+98,Vecinos y convivencia,"Dos personas que se odian deben fingir llevarse bien frente a propietarios, familiares o visitas importantes",drama,medio,rivalidad,contenido
+99,Vecinos y convivencia,Un problema de estacionamiento se convierte en una rivalidad absurda entre varios residentes,humor,suave,"rivalidad, amistad",desafiante
+100,Vecinos y convivencia,"Durante un apagón, varios vecinos terminan conviviendo más de lo esperado",social,medio,"amistad, romance, familia",cotidiano
+101,"Trabajo, universidad y vida profesional",Deben cubrir juntos una crisis inesperada en el trabajo justo cuando nadie más puede hacerlo,social,medio,"amistad, rivalidad, romance",tenso
+102,"Trabajo, universidad y vida profesional",Un proyecto grupal universitario los obliga a depender el uno del otro,social,medio,"amistad, rivalidad, romance",incómodo
+103,"Trabajo, universidad y vida profesional","Uno descubre que su nuevo jefe, profesor o supervisor es alguien de su pasado",drama,medio,"rivalidad, romance",contenido
+104,"Trabajo, universidad y vida profesional",Una recomendación profesional pone a uno en deuda con alguien a quien no quería deber nada,emocional,suave,"amistad, rivalidad",incómodo
+105,"Trabajo, universidad y vida profesional","Un cliente, paciente o alumno genera un vínculo inesperado entre ambos",emocional,suave,"amistad, romance",cercano
+106,"Trabajo, universidad y vida profesional",Deben mantener una imagen profesional mientras su conflicto personal empeora,drama,fuerte,"rivalidad, romance",tenso
+107,"Trabajo, universidad y vida profesional","Una denuncia, queja o problema administrativo obliga a todos a tomar partido",conflicto,fuerte,"rivalidad, amistad",pesado
+108,"Trabajo, universidad y vida profesional",Uno ayuda al otro a ocultar un error que podría costarle la carrera,drama,fuerte,"amistad, romance",peligroso
+109,"Trabajo, universidad y vida profesional",Una mentoría profesional empieza a volverse demasiado personal,emocional,medio,"amistad, romance",ambiguo
+110,"Trabajo, universidad y vida profesional",El cierre de una etapa académica o laboral obliga a decidir qué relaciones continúan fuera de ese espacio,emocional,fuerte,"amistad, romance",melancólico
+111,Situaciones o eventos grupales,Un viaje entre amigos empieza como descanso y termina sacando viejos resentimientos a la superficie,social,medio,"amistad, romance, rivalidad",caótico
+112,Situaciones o eventos grupales,La lectura de un testamento reúne a varios familiares con intereses completamente opuestos,drama,fuerte,"familia, rivalidad",denso
+113,Situaciones o eventos grupales,Durante una despedida de soltero o soltera sucede una revelación que cambiará la dinámica del grupo,drama,medio,"amistad,rivalidad, romance",caótico
+114,Situaciones o eventos grupales,"Un grupo de apoyo, terapia o actividad compartida conecta a personas que jamás se habrían buscado por su cuenta",emocional,medio,"amistad, romance",vulnerable
+115,Situaciones o eventos grupales,"Una reunión de exalumnos revive antiguas alianzas, rivalidades y asuntos no resueltos",drama,medio,"amistad, romance, rivalidad",nostálgico
+116,Situaciones o eventos grupales,El final de la noche deja a dos personas teniendo la conversación que evitaron durante todo un evento,emocional,medio,"romance, amistad",íntimo
+117,Situaciones o eventos grupales,Una celebración de cumpleaños aparentemente simple termina en una discusión inesperada,social,suave,"familia, amistad",incómodo
+118,Situaciones o eventos grupales,"Durante una reunión familiar, alguien conecta con una persona que resulta ser la nueva pareja de uno de sus primos",drama,suave,"familia, amistad, romance",ambiguo
+119,Situaciones o eventos grupales,"Un grupo de amigos organiza una intervención para alguien que claramente necesita ayuda, aunque nadie sabe realmente cómo hacerlo",emocional,medio,"amistad, familia",incómodo
+120,"Crisis personales, identidad y procesos de cambio",Una pareja enfrenta el desgaste emocional de intentar tener hijos sin éxito,drama,fuerte,"romance, familia",vulnerable
+121,"Crisis personales, identidad y procesos de cambio",Un embarazo inesperado obliga a replantear una relación que parecía estable,emocional,fuerte,"romance, familia",incierto
+122,"Crisis personales, identidad y procesos de cambio",Alguien comienza a cuestionar una vida que construyó por costumbre y no por deseo,emocional,medio,romance,melancólico
+123,"Crisis personales, identidad y procesos de cambio",Una persona atraviesa un duelo que nadie a su alrededor parece saber acompañar,drama,fuerte,"amistad, familia",pesado
+124,"Crisis personales, identidad y procesos de cambio","Una crisis de ansiedad, depresión o agotamiento obliga a aceptar ayuda por primera vez",emocional,fuerte,"amistad, romance, familia",vulnerable
+125,"Crisis personales, identidad y procesos de cambio","Después de años de negación, alguien empieza a confrontar su orientación sexual y lo que eso implica",emocional,fuerte,romance,íntimo
+126,"Crisis personales, identidad y procesos de cambio",Una separación o divorcio obliga a reconstruir una identidad fuera de la relación,drama,medio,"romance, amistad",agridulce
+127,"Crisis personales, identidad y procesos de cambio",Una enfermedad propia o de alguien cercano cambia por completo las prioridades de todos,drama,fuerte,"familia, amistad, romance",intenso
+128,"Crisis personales, identidad y procesos de cambio","El miedo a envejecer, quedarse solo o sentir que “ya es tarde” empieza a afectar decisiones importantes",emocional,medio,"personal, romance",melancólico
+129,"Crisis personales, identidad y procesos de cambio","Alguien decide empezar de nuevo en otra ciudad, trabajo o estilo de vida sin saber realmente quién será después",emocional,medio,"amistad, romance",esperanzador
+130,"Crisis personales, identidad y procesos de cambio","Un matrimonio que parecía estable se sostiene únicamente por costumbre, silencio y miedo a empezar de nuevo",drama,fuerte,"romance, familia",asfixiante
+131,"Crisis personales, identidad y procesos de cambio",Una persona intenta mantenerse sobria mientras todo a su alrededor parece empujarla de vuelta a viejos hábitos,crisis,fuerte,"personal, romance, amistad",frágil
+132,"Crisis personales, identidad y procesos de cambio","Después de tomar una decisión importante, alguien empieza a preguntarse si arruinó su propia vida",emocional,fuerte,"personal, romance",introspectivo
+133,"Crisis personales, identidad y procesos de cambio","Una relación prohibida obliga a elegir entre deseo, lealtad y las consecuencias inevitables",romance,fuerte,romance,intenso
+134,"Crisis personales, identidad y procesos de cambio",Alguien descubre que ha construido toda su vida alrededor de expectativas ajenas y no sabe cómo salir de ahí,emocional,fuerte,"personal, familiar",vacío
+135,"Crisis personales, identidad y procesos de cambio",Una recaída emocional o adictiva destruye meses —o años— de aparente estabilidad,crisis,fuerte,"amistad, romance",devastador
+136,"Crisis personales, identidad y procesos de cambio",Una persona empieza a aceptar que nunca quiso la vida que dijo querer durante años,crisis,medio,romance,silencioso
+137,"Crisis personales, identidad y procesos de cambio",Volver a ver a alguien del pasado revive una versión de sí mismo que creía enterrada,emocional,medio,"romance, amistad",nostálgico
+138,"Crisis personales, identidad y procesos de cambio","Una infidelidad no destruye la relación de inmediato, pero obliga a decidir qué significa realmente quedarse",drama,fuerte,"romance, familia",amargo
+139,"Crisis personales, identidad y procesos de cambio",Alguien exitoso en apariencia empieza a desmoronarse en privado por la presión de sostener esa imagen,crisis,fuerte,"amistad, trabajo, romance",contenido
+140,"Poder, dinero, reputación y consecuencias",La lectura de un testamento convierte una reunión familiar en una guerra silenciosa,conflicto,fuerte,"familia, rivalidad",denso
+141,"Poder, dinero, reputación y consecuencias",Un divorcio empieza a volverse más una negociación de poder que una separación emocional,conflicto,fuerte,"romance, conflicto",amargo
+142,"Poder, dinero, reputación y consecuencias","Un rumor sobre una infidelidad, fraude o escándalo amenaza con destruir una imagen pública cuidadosamente construida",poder,fuerte,"romance, rivalidad, familia",tenso
+143,"Poder, dinero, reputación y consecuencias",Dos personas deben seguir trabajando juntas aunque una de ellas descubrió una traición financiera importante,negocios,medio,"rivalidad, amistad",contenido
+144,"Poder, dinero, reputación y consecuencias",Una deuda antigua regresa en el peor momento posible y obliga a pedir ayuda a quien menos quería acudir,conflicto,medio,"amistad, rivalidad",incómodo
+145,"Poder, dinero, reputación y consecuencias",Un negocio familiar pone en riesgo la estabilidad financiera de una familia,conflicto,fuerte,"familia, rivalidad",pesado
+146,"Poder, dinero, reputación y consecuencias","Una demanda, denuncia o problema legal obliga a todos a elegir de qué lado están",conflicto,fuerte,"familia, amistad, rivalidad",hostil
+147,"Poder, dinero, reputación y consecuencias",Mantener las apariencias sociales empieza a costar más de lo que realmente pueden sostener,poder,medio,"familia, rivalidad",asfixiante
+148,"Poder, dinero, reputación y consecuencias",Una alianza por conveniencia económica termina generando una cercanía que nadie esperaba,poder,medio,"familia, romance",ambiguo
+149,"Poder, dinero, reputación y consecuencias","Alguien descubre que su apellido, su familia o su prestigio pesa más que cualquier decisión personal",poder,fuerte,"familia, romance",resignado
+150,"Duelo, crisis personales y sanación",Dos personas que amaban a alguien de formas distintas deben aprender a convivir con la misma pérdida,drama,fuerte,"amistad, familia, romance",melancólico
+151,"Duelo, crisis personales y sanación","Volver a una casa, ciudad o rutina después de una pérdida hace evidente todo lo que ya no existe",drama,medio,"personal, familiar",vacío
+152,"Duelo, crisis personales y sanación",Una amistad se desgasta porque uno está intentando sobrevivir y el otro no sabe cómo acompañarlo,emocional,medio,"amistad, familia",silencioso
+153,"Duelo, crisis personales y sanación","Después de tocar fondo, alguien debe aceptar ayuda de una persona a la que había alejado",crisis,fuerte,"amistad, romance",vulnerable
+154,"Duelo, crisis personales y sanación",Una persona exitosa en apariencia empieza a cuestionar si realmente está viviendo la vida que quería,crisis,medio,personal,introspectivo
+155,"Duelo, crisis personales y sanación",Un reencuentro inesperado obliga a enfrentar una versión de sí mismo que preferiría olvidar,emocional,medio,"romance, amistad",incómodo
+156,"Duelo, crisis personales y sanación",Aprender a convivir con una nueva limitación física o emocional cambia todas las relaciones alrededor,drama,fuerte,"familia, romance, amistad",intenso
+157,"Duelo, crisis personales y sanación",Una conversación pendiente con alguien que ya no está sigue afectando cada decisión importante,drama,fuerte,"personal, familia",pesado
+158,"Duelo, crisis personales y sanación",Intentar perdonarse a uno mismo resulta más difícil que perdonar a cualquier otra persona,emocional,fuerte,"personal, familia, amistad",íntimo
+158,"Duelo, crisis personales y sanación",Alguien que siempre fue el sostén de todos finalmente se derrumba cuando nadie lo esperaba,crisis,fuerte,"familia, amistad, romance",contenido
+159,Relaciones Románticas," Empiezan a intercambiar notas anónimas en un café, sin saber que ya se conocen de vista.",casual,suave,romance,cálido
+160,Relaciones Románticas,Una confusión con una reservación los obliga a compartir una mesa durante una noche tranquila.,casual,suave,romance,incómodo
+161,Relaciones Románticas,Coinciden cada semana en el mismo puesto de flores y terminan inventando excusas para volver a verse.,casual,suave,romance,tierno
+162,Relaciones Románticas,"Uno ayuda al otro a elegir un regalo para alguien más, aunque la conversación empieza a sentirse demasiado personal.",casual,suave,romance,ambiguo
+163,Relaciones Románticas,Se ofrecen a acompañarse a un evento aburrido y descubren que juntos la noche se vuelve soportable.,casual,suave,romance,ligero
+164,Relaciones Románticas,"Deciden tener una cita falsa para evitar preguntas incómodas, pero la actuación empieza a sentirse demasiado natural.",casual,medio,romance,ambiguo
+165,Relaciones Románticas,Uno descubre que la persona con la que está saliendo fue importante en el pasado de alguien cercano,drama,medio,romance,tenso
+166,Relaciones Románticas,Una noche de confianza revela una diferencia importante en lo que ambos esperan del amor. ,emocional,medio,romance,nostálgico
+167,Conocer a Alguien,Dos desconocidos quedan atrapados en el mismo lugar durante una emergencia y deben decidir si confiar el uno en el otro antes de que la situación empeore.,drama,fuerte,"amistad,rivalidad",tenso
+168,Conocer a Alguien,"Una persona interviene en una discusión pública para defender a alguien que no conoce, sin imaginar que acaba de involucrarse en un conflicto mucho más grande.",drama,fuerte,"amistad,rivalidad",intenso
+169,Conocer a Alguien,"Se conocen después de descubrir que ambos fueron citados por la misma persona, quien nunca aparece y deja una amenaza difícil de ignorar.",drama,fuerte,"amistad,rivalidad,romance",desconcertante
+170,Conocer a Alguien,Una noche que parecía casual se convierte en una confesión incómoda cuando uno reconoce al otro por algo que preferiría mantener enterrado.,drama,fuerte,"romance,rivalidad",incómodo
+171,Conocer a Alguien,Dos personas se ven obligadas a colaborar tras presenciar un accidente que podría comprometerlas si deciden contar la verdad completa.,emocional,fuerte,"amistad,romance",vulnerable
+172,Tensión romántica,"Durante una reunión social, ambos terminan apartándose del grupo sin planearlo y encuentran una calma rara en la compañía del otro.",social,suave,romance,cálido
+173,Tensión romántica,"Una ayuda sencilla, casi doméstica, se vuelve incómodamente íntima cuando ambos se dan cuenta de lo fácil que sería acostumbrarse a esa cercanía.",emocional,suave,romance,íntimo
+174,Tensión romántica,"Dos personas coinciden en una actividad tranquila y descubren que la conversación fluye mejor de lo que esperaban, aunque ninguno se anima a nombrar lo que está pasando.",romance,suave,romance,ambiguo
+175,Tensión romántica,"Uno nota que el otro recuerda detalles pequeños de conversaciones anteriores, y ese gesto cambia el tono de un encuentro que parecía casual.",romance,suave,romance,cercano
+176,Tensión romántica,Comparten un trayecto corto por la ciudad y una interrupción inesperada les da más tiempo juntos del que cualquiera habría admitido querer.,casual,suave,romance,ligero
+177,Vecinos y convivencia,Una fuga grave en el edificio obliga a dos vecinos que apenas se toleran a organizarse juntos antes de que el problema afecte a más personas.,conflicto,fuerte,rivalidad,tenso
+178,Vecinos y convivencia,"Uno escucha una discusión fuerte al otro lado de la pared y debe decidir si intervenir, llamar a alguien o fingir que no oyó nada.",drama,fuerte,amistad,incómodo
+179,Vecinos y convivencia,Dos vecinos descubren que sus rutinas se han mezclado demasiado cuando un problema doméstico revela cuánto dependen el uno del otro.,emocional,fuerte,romance,vulnerable
+180,Vecinos y convivencia,Una reunión vecinal se sale de control cuando una acusación directa obliga a varios residentes a tomar partido.,social,fuerte,rivalidad,hostil
+181,Vecinos y convivencia,"Una entrega equivocada deja en manos de un vecino algo demasiado personal, y devolverlo se vuelve más complicado de lo esperado.",casual,fuerte,romance,desconcertante
+182,Reencuentros y segundas oportunidades,"Uno encuentra una fotografía vieja en un mercadillo y busca al otro solo para devolverle ese pedazo de pasado, sin saber si será bien recibido.",emocional,suave,romance,melancólico
+183,Reencuentros y segundas oportunidades,"Dos personas se reencuentran en una librería cuando ambas intentan comprar el mismo ejemplar usado, y una dedicatoria olvidada abre una conversación que ninguno esperaba retomar.",emocional,suave,romance,nostálgico
+184,Reencuentros y segundas oportunidades,"Uno reconoce al otro en una clase o taller al que llegó por recomendación, pero decide esperar al final para acercarse y comprobar si también fue recordado.",social,suave,amistad,cercano
+185,Reencuentros y segundas oportunidades,"Una mudanza deja por accidente una caja antigua en la puerta equivocada, y devolverla obliga a revisar recuerdos que parecían inofensivos.",casual,suave,romance,agridulce
+186,Reencuentros y segundas oportunidades,"Se cruzan en una sala de espera después de años sin hablar y terminan compartiendo una conversación breve, torpe, pero menos amarga de lo que imaginaban.",drama,suave,amistad,incómodo
+187,Conocer a Alguien,"Dos desconocidos comparten una mesa en una celebración ajena y descubren, por comentarios de otros invitados, que sus familias o círculos llevan años evitando mencionar el mismo problema.",social,fuerte,"amistad,rivalidad",pesado
+188,Conocer a Alguien,"Una persona recibe por error los resultados de una prueba, denuncia o documento delicado, y al intentar devolverlo conoce a alguien que no quería que esa información saliera a la luz.",drama,fuerte,"amistad,rivalidad",desconcertante
+189,Conocer a Alguien,"Dos personas se conocen en una subasta, venta de garaje o remate cuando ambas pujan por un objeto que parece común, pero que tiene un valor personal enorme para una de ellas.",emocional,fuerte,"amistad,romance",intenso
+190,Conocer a Alguien,"Un apagón deja a varias personas encerradas en un negocio después del cierre, y dos desconocidos terminan descubriendo que uno de ellos mintió sobre por qué estaba allí.",conflicto,fuerte,"rivalidad,romance",tenso
+191,Conocer a Alguien,"Una persona acompaña a alguien mayor, enfermo o vulnerable a una cita importante, y allí conoce a quien parece saber demasiado sobre una parte de su vida privada.",emocional,fuerte,"amistad,romance",incómodo
+192,"Trabajo, universidad y vida profesional","Una libreta compartida para pendientes laborales empieza a llenarse de comentarios personales en los márgenes, hasta que una nota escrita con prisa cambia el tono de toda la relación.",laboral,suave,romance,íntimo
+193,Conocer a Alguien,"Alguien deja olvidado un cuaderno lleno de listas, frases tachadas y direcciones sin contexto; quien lo encuentra decide devolverlo, pero al hacerlo descubre que una de esas notas habla de un lugar que también conoce demasiado bien.",emocional,medio,amistad,desconcertante
+194,Tensión romántica,"Dos personas quedan a cargo de ordenar una mesa de objetos perdidos después de un evento, y cada cosa que intentan clasificar termina revelando gustos, heridas o manías que los acercan sin que lo busquen.",romance,suave,romance,cercano
+195,Vecinos y convivencia,"Una planta que alguien dejó en el pasillo empieza a recibir cuidados de dos vecinos distintos, hasta que ambos descubren que han estado escribiendo pequeñas notas para la misma maceta.",casual,suave,amistad,ligero
+196,Reencuentros y segundas oportunidades,"Uno encuentra en una tienda de segunda mano una prenda que perteneció al otro, con una marca o arreglo que solo podría reconocer alguien que estuvo cerca.",emocional,medio,romance,nostálgico
+197,"Crianza, hijos y responsabilidades","Una receta escrita a mano aparece entre papeles viejos, pero nadie recuerda de quién era; intentar prepararla reúne a dos familiares que llevan años evitando hablar de la persona que la dejó.",familiar,medio,familia,agridulce
+198,Conocer a Alguien,"Durante una función casi vacía de cine, dos personas son las únicas que se quedan hasta el final de una película antigua, y una conversación sobre una escena específica revela una pérdida que ambos entienden de formas distintas.",emocional,suave,amistad,melancólico
+199,Relaciones románticas,"Una pareja intenta elegir juntos un mueble, una lámpara o un objeto mínimo para una casa que todavía no saben si realmente están construyendo en común.",romance,medio,romance,vulnerable
+200,Rivalidades y conflictos,"Una persona descubre que su rival conserva, en secreto, un recorte, foto o recuerdo de un momento en que ambos estuvieron del mismo lado.",conflicto,medio,rivalidad,ambiguo
+201,Amistades y alianzas,"Alguien empieza a recibir postales sin remitente desde lugares que nunca ha visitado, hasta que una amistad reciente reconoce la letra y debe decidir si explicar de dónde vienen.",social,medio,amistad,desconcertante
+202,"Secretos, mentiras y favores incómodos","Alguien encuentra una grabación vieja en un teléfono, cámara o contestadora olvidada, y al compartirla descubre que la otra persona ya conocía parte de esa verdad.",drama,medio,"amistad, romance",íntimo
+203,Amistades y alianzas,"Una amistad reciente encuentra una lista de pequeñas cosas que la otra persona quería hacer antes de abandonar la ciudad, y decide ayudarle a cumplir una de ellas sin preguntar demasiado.",emocional,suave,amistad,cálido
+204,"Citas, relaciones  y ex parejas",Dos personas intentan tener una cita tranquila en un lugar donde ninguno esperaba encontrarse con recuerdos de una relación anterior.,romance,suave,romance,frágil
+205,Familia y relaciones personales,"Un objeto heredado aparece guardado en la casa equivocada, y devolverlo abre una conversación pendiente entre familiares que casi nunca se permiten ser honestos.",familiar,suave,familia,cálido
+206,Situaciones o eventos grupales,"Durante una actividad comunitaria, alguien encuentra una carta sin destinatario entre los objetos del evento y varios asistentes creen reconocer parte de la historia.",social,fuerte,"amistad, rivalidad",caótico
+207,"Trabajo, universidad y vida profesional","Una persona deja por error una nota personal dentro de un expediente, carpeta o libro compartido, y quien la encuentra decide responder en el margen.",laboral,suave,"amistad, romance",cotidiano
+208,Rivalidades y conflictos,Dos rivales quedan asignados a revisar un archivo antiguo y descubren que alguien registró una versión muy distinta del conflicto que ambos creían conocer.,conflicto,suave,rivalidad,sarcástico
+209,"Poder, dinero, reputación y consecuencias","Una invitación a un evento exclusivo llega a la persona equivocada, pero usarla podría abrirle una puerta que también compromete a alguien más.",poder,medio,"rivalidad, romance",ambiguo
+210,"Crianza, hijos y responsabilidades","Un dibujo infantil termina en manos de alguien que no debía verlo, revelando una preocupación que el niño no se atrevía a decir en voz alta.",familiar,suave,"familia, amistad",cercano
+211,Vecinos y convivencia,"Una llave olvidada en una maceta obliga a dos vecinos a hablar de una ausencia que todos en el edificio han notado, pero nadie se ha atrevido a mencionar.",casual,fuerte,"amistad, romance",vulnerable
+212,Situaciones o eventos grupales,"Durante un intercambio de regalos, alguien recibe un objeto demasiado específico para ser casual y todos empiezan a preguntarse quién conoce tanto al destinatario.",social,medio,"amistad, romance",sorprendente
+213,Conocer a Alguien,"Alguien encuentra una tarjeta de biblioteca usada como separador en un libro devuelto, y al buscar a su dueño descubre que ambos subrayaron la misma frase por razones muy distintas.",emocional,medio,"amistad, romance",nostálgico
+214,Conocer a Alguien,Dos personas coinciden frente a una vitrina cerrada intentando fotografiar el mismo objeto antiguo que les recuerda a alguien que ya no está.,casual,suave,"amistad, romance",cercano
+215,Conocer a Alguien,"Una libreta de dibujos queda olvidada en una banca del parque; al devolverla, quien la encontró reconoce un rostro que aparece repetido en varias páginas.",emocional,fuerte,"amistad, romance",desconcertante
+216,Conocer a Alguien,"Durante una venta de objetos usados, dos desconocidos descubren que llevan años buscando piezas distintas de una misma historia familiar.",familiar,medio,"amistad, familia",agridulce
+217,Conocer a Alguien,Alguien llega a una cita equivocada y decide quedarse cuando la otra persona empieza a hablar como si realmente la estuviera esperando.,social,medio,"amistad, romance",ambiguo
+218,Amistades y alianzas,Una amistad nueva descubre que ambos guardan entradas de conciertos a los que fueron solos y propone recrear una de esas noches sin explicar por qué le importa tanto.,emocional,suave,amistad,cálido
+219,Amistades y alianzas,"Dos personas empiezan a intercambiar objetos pequeños en un casillero, buzón o escritorio compartido hasta que uno deja algo demasiado personal para fingir que era un juego.",social,medio,"amistad, romance",íntimo
+220,Amistades y alianzas,Una alianza improvisada nace cuando ambos se dan cuenta de que han estado cubriendo la misma mentira por motivos completamente diferentes.,conflicto,fuerte,"amistad, rivalidad",tenso
+221,Amistades y alianzas,Alguien pide ayuda para vaciar una habitación antes de mudarse y cada caja abierta revela una versión de sí mismo que nunca le contó a su amistad.,emocional,medio,amistad,vulnerable
+222,Amistades y alianzas,"Dos amigos intentan seguir una lista de planes escrita años atrás, pero el primer punto ya muestra que ninguno es la misma persona que prometió cumplirla.",drama,medio,amistad,agridulce
+223,"Citas, relaciones  y ex parejas","Una pareja encuentra una foto de cabina que nunca recogieron de una primera cita, y el gesto de volver por ella abre una conversación que ambos habían evitado.",romance,suave,romance,nostálgico
+224,"Citas, relaciones  y ex parejas","Un ex devuelve por correo un objeto mínimo y absurdo, pero incluye una nota tan cuidadosa que obliga a revisar qué quedó realmente pendiente.",emocional,medio,romance,contenido
+225,"Citas, relaciones  y ex parejas",Dos personas intentan elegir una canción para un evento compartido y descubren que cada una asocia la misma melodía con una pérdida distinta.,romance,medio,romance,melancólico
+226,"Citas, relaciones  y ex parejas","Una reservación hecha meses atrás sigue activa después de una ruptura, y ninguno sabe si cancelar o presentarse para comprobar qué queda.",drama,fuerte,romance,amargo
+227,"Citas, relaciones  y ex parejas","Alguien guarda durante demasiado tiempo una llave que ya no debería tener, y devolverla se convierte en una despedida más honesta que la ruptura.",emocional,fuerte,romance,resignado
+228,Familia y relaciones personales,"Una caja de adornos de temporada aparece con etiquetas escritas por alguien que ya no vive allí, y dos familiares descubren que recuerdan celebraciones muy distintas.",familiar,suave,familia,nostálgico
+229,Familia y relaciones personales,Un familiar encuentra una grabación casera sin fecha y decide verla con quien menos quería compartir ese recuerdo.,familiar,medio,familia,incómodo
+230,Familia y relaciones personales,Dos familiares heredan una colección de cartas sin abrir y deben decidir si respetan el silencio o leen lo que podría cambiar la imagen de alguien querido.,familiar,fuerte,familia,denso
+231,Familia y relaciones personales,Una visita inesperada para reparar algo doméstico obliga a un familiar a explicar por qué cambió todas las cerraduras sin avisar.,drama,medio,"familia, amistad",tenso
+232,Familia y relaciones personales,"Durante una comida pequeña, alguien sirve por accidente el platillo favorito de una persona ausente y la conversación se rompe donde nadie esperaba.",familiar,medio,familia,melancólico
+233,Reencuentros y segundas oportunidades,Dos personas se reconocen en una fila porque una lleva todavía el llavero que la otra le regaló cuando prometieron no perder contacto.,emocional,suave,"amistad, romance",cercano
+234,Reencuentros y segundas oportunidades,"Un boleto viejo cae de un libro prestado años atrás y obliga a devolver no solo el libro, sino una explicación que llegó tarde.",emocional,medio,romance,agridulce
+235,Reencuentros y segundas oportunidades,Se reencuentran al donar objetos para una causa común y ambos intentan desprenderse de recuerdos que el otro reconoce demasiado bien.,social,medio,"amistad, romance",agridulce
+236,Reencuentros y segundas oportunidades,"Una persona encuentra el nombre del otro en una placa, lista de espera o registro antiguo y entiende que nunca supo toda la historia de su ausencia.",drama,fuerte,"amistad, romance",desconcertante
+237,Reencuentros y segundas oportunidades,Alguien conserva una postal sin enviar durante años y decide entregarla cuando descubre que el otro volvió a la ciudad.,emocional,suave,romance,melancólico
+238,Tensión romántica,Una persona presta su abrigo durante unos minutos y lo recibe de vuelta con un objeto olvidado en el bolsillo que revela más intimidad de la esperada.,romance,suave,romance,íntimo
+239,Tensión romántica,Dos personas preparan juntas una mesa para invitados y cada pequeño roce se vuelve más evidente porque ambos intentan actuar con absoluta normalidad.,romance,suave,romance,contenido
+240,Tensión romántica,"Una fotografía grupal los deja demasiado cerca en el encuadre, y los comentarios de otros vuelven imposible fingir que nadie notó la tensión.",social,medio,romance,incómodo
+241,Tensión romántica,"Alguien ayuda a vendar, peinar o arreglar un detalle antes de una salida importante, y la cercanía abre una pregunta que ninguno se atreve a hacer.",emocional,medio,romance,vulnerable
+242,Tensión romántica,Dos personas se turnan para cuidar un objeto frágil durante un evento y terminan cuidándose entre sí con una naturalidad que los asusta.,romance,medio,romance,frágil
+243,Vecinos y convivencia,"Un vecino deja por error una caja de fotografías en el área común, y quien la encuentra reconoce un rincón del edificio que ya no existe.",casual,medio,amistad,nostálgico
+244,Vecinos y convivencia,"Dos vecinos empiezan a coincidir en la azotea para tender ropa, hasta que una prenda olvidada revela una ausencia de la que nadie habla.",emocional,medio,"amistad, romance",silencioso
+245,Vecinos y convivencia,Una reparación mal hecha deja visible una marca antigua en la pared entre dos departamentos y ambos descubren que el edificio guarda más historia que sus habitantes.,casual,fuerte,"amistad, rivalidad",desconcertante
+246,Vecinos y convivencia,"Un ruido repetido cada noche resulta venir de una rutina de cuidado, duelo o insomnio que cambia la forma en que un vecino mira al otro.",emocional,suave,"amistad, romance",cercano
+247,Vecinos y convivencia,Una fiesta pequeña deja un objeto sentimental en el departamento equivocado y devolverlo obliga a entrar en una intimidad que no estaba prevista.,social,medio,romance,ambiguo
+248,"Trabajo, universidad y vida profesional",Una persona encuentra anotaciones personales en los márgenes de un manual de trabajo y descubre que alguien más también está pensando en renunciar.,laboral,medio,amistad,vulnerable
+249,"Trabajo, universidad y vida profesional","Dos compañeros deben archivar material viejo y encuentran una carpeta con evaluaciones, cartas o proyectos que muestran cuánto ha cambiado la institución.",laboral,suave,"amistad, rivalidad",nostálgico
+250,"Trabajo, universidad y vida profesional","Un error en una presentación pública muestra por accidente una diapositiva personal, y alguien debe decidir si cubrirlo o exponerlo.",laboral,fuerte,"amistad, rivalidad",tenso
+251,"Trabajo, universidad y vida profesional",Alguien ocupa por error el escritorio de otra persona y encuentra un calendario lleno de recordatorios que no parecen laborales.,casual,medio,"amistad, romance",desconcertante
+252,"Trabajo, universidad y vida profesional","Un proyecto olvidado recibe finalmente una respuesta años después, cuando quienes lo iniciaron ya habían dejado de creer en él.",laboral,medio,amistad,esperanzador
+253,Rivalidades y conflictos,"Dos rivales descubren que ambos han estado visitando el mismo lugar para sentirse en paz, y ninguno quiere ceder ese refugio.",conflicto,suave,rivalidad,sarcástico
+254,Rivalidades y conflictos,Una competencia menor se vuelve personal cuando un objeto premiado resulta tener valor sentimental para ambos.,conflicto,medio,rivalidad,desafiante
+255,Rivalidades y conflictos,"Alguien encuentra una carta de disculpa que su rival escribió pero nunca entregó, y ahora debe decidir si usarla como arma o como puente.",drama,fuerte,"rivalidad, amistad",ambiguo
+256,Rivalidades y conflictos,Dos personas enfrentadas deben compartir una mesa en un homenaje donde todos creen que ya hicieron las paces.,social,medio,rivalidad,incómodo
+257,Rivalidades y conflictos,Un rumor viejo resurge al aparecer una foto que contradice la versión que ambos han defendido durante años.,drama,fuerte,rivalidad,pesado
+258,"Poder, dinero, reputación y consecuencias","Una persona recibe una invitación manuscrita a un círculo al que siempre quiso pertenecer, pero el remitente espera que traicione a alguien cercano.",poder,fuerte,"rivalidad, amistad",amenazante
+259,"Poder, dinero, reputación y consecuencias","Un objeto empeñado años atrás reaparece en una vitrina cara, y recuperarlo podría exponer una etapa que alguien ocultó por vergüenza.",drama,medio,"romance, amistad",amargo
+260,"Poder, dinero, reputación y consecuencias","Durante una cena de beneficencia, alguien nota que una donación pública intenta comprar silencio más que ayudar a nadie.",poder,medio,rivalidad,hostil
+261,"Secretos, mentiras y favores incómodos","Alguien encuentra una nota escondida detrás de un cuadro, escrita para una persona que jamás llegó a leerla.",drama,medio,"amistad, romance",melancólico
+262,"Secretos, mentiras y favores incómodos","Un favor aparentemente sencillo consiste en entregar un sobre sellado, pero el destinatario reacciona como si hubiera esperado años por él.",drama,fuerte,"amistad, rivalidad",tenso
